@@ -1,0 +1,56 @@
+{
+  "age_medians_by_title": {
+    "Master": 3.0,
+    "Miss": 22.0,
+    "Mr": 30.0,
+    "Mrs": 35.0,
+    "Rare": 49.0
+  },
+  "age_global_median": 28.5,
+  "fare_medians_by_pclass": {
+    "1": 57.9792,
+    "2": 14.5,
+    "3": 8.05
+  },
+  "fare_global_median": 14.4542,
+  "embarked_mode": "S",
+  "age_bins": [
+    0,
+    12,
+    18,
+    35,
+    60,
+    100
+  ],
+  "title_categories": [
+    "Master",
+    "Miss",
+    "Mr",
+    "Mrs",
+    "Rare"
+  ],
+  "feature_cols": [
+    "Pclass",
+    "Sex_Encoded",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare_Log",
+    "Family_Size",
+    "Is_Alone",
+    "Has_Cabin",
+    "Age_Group",
+    "Embarked_Q",
+    "Embarked_S",
+    "Title_Master",
+    "Title_Miss",
+    "Title_Mr",
+    "Title_Mrs",
+    "Title_Rare"
+  ],
+  "sex_classes": [
+    "female",
+    "male"
+  ],
+  "notes": "Параметры вычислены только на development-части (80% train)."
+}

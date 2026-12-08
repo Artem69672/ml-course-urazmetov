@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and local config
+.env
+.env.*
+*.local
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Не игнорируем модели, графики и небольшие CSV: они нужны для сдачи модуля.
+# Крупные файлы (>10 MB) в этот репозиторий не добавляются.
+
+# Учебные материалы и временные файлы (не часть сдаваемого репозитория)
+Informatsionnoe_pismo_studentam_ZFO.pdf
+ПКТб-*/
+letter.txt
+module1_assignment.md
+nul

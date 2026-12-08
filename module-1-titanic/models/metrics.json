@@ -1,0 +1,171 @@
+{
+  "logistic_regression": {
+    "accuracy": 0.8435754189944135,
+    "precision": 0.7971014492753623,
+    "recall": 0.7971014492753623,
+    "f1": 0.7971014492753623,
+    "roc_auc": 0.8707509881422926,
+    "training_time_sec": 0.015151400002650917,
+    "threshold": 0.5,
+    "params": {
+      "C": 1.0,
+      "penalty": "l2 (default)",
+      "solver": "lbfgs",
+      "max_iter": 2000
+    },
+    "confusion_matrix": [
+      [
+        96,
+        14
+      ],
+      [
+        14,
+        55
+      ]
+    ],
+    "cv_roc_auc_mean": 0.8752104245168508,
+    "cv_roc_auc_std": 0.02279818821809014,
+    "roc_auc_ci_low": 0.8045127607896944,
+    "roc_auc_ci_high": 0.9270828242098402
+  },
+  "decision_tree": {
+    "accuracy": 0.8044692737430168,
+    "precision": 0.8695652173913043,
+    "recall": 0.5797101449275363,
+    "f1": 0.6956521739130435,
+    "roc_auc": 0.8531620553359685,
+    "training_time_sec": 5.619398700015154,
+    "threshold": 0.5,
+    "params": {
+      "criterion": "gini",
+      "max_depth": 5,
+      "min_samples_leaf": 2,
+      "min_samples_split": 20
+    },
+    "confusion_matrix": [
+      [
+        104,
+        6
+      ],
+      [
+        29,
+        40
+      ]
+    ],
+    "cv_roc_auc_mean": 0.8684798349218411,
+    "cv_roc_auc_std": 0.017312305270872044,
+    "roc_auc_ci_low": 0.7866663944163944,
+    "roc_auc_ci_high": 0.9144397459942576
+  },
+  "random_forest": {
+    "accuracy": 0.8212290502793296,
+    "precision": 0.7936507936507936,
+    "recall": 0.7246376811594203,
+    "f1": 0.7575757575757576,
+    "roc_auc": 0.8545454545454546,
+    "training_time_sec": 0.9988158000051044,
+    "threshold": 0.5,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt"
+    },
+    "confusion_matrix": [
+      [
+        97,
+        13
+      ],
+      [
+        19,
+        50
+      ]
+    ],
+    "cv_roc_auc_mean": 0.8800322979006363,
+    "cv_roc_auc_std": 0.02307402435151176,
+    "roc_auc_ci_low": 0.7849817197135771,
+    "roc_auc_ci_high": 0.9144530341780981
+  },
+  "hist_gradient_boosting": {
+    "accuracy": 0.8044692737430168,
+    "precision": 0.7575757575757576,
+    "recall": 0.7246376811594203,
+    "f1": 0.7407407407407407,
+    "roc_auc": 0.8423583662714098,
+    "training_time_sec": 0.20951949997106567,
+    "threshold": 0.5,
+    "params": {
+      "max_iter": 250,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "l2_regularization": 0.1
+    },
+    "confusion_matrix": [
+      [
+        94,
+        16
+      ],
+      [
+        19,
+        50
+      ]
+    ],
+    "cv_roc_auc_mean": 0.8901404457321386,
+    "cv_roc_auc_std": 0.02150808619920758,
+    "roc_auc_ci_low": 0.7724936474936475,
+    "roc_auc_ci_high": 0.9025917123761829
+  },
+  "meta": {
+    "student": "Уразметов Артём Русланович",
+    "group": "АСОиУбз-23-2 (ЗФО)",
+    "discipline": "Машинное обучение (продвинутый уровень)",
+    "academic_year": "2026/2027",
+    "submission_date": "2026-12-08",
+    "dataset": "Titanic - Machine Learning from Disaster",
+    "source": "https://www.kaggle.com/c/titanic",
+    "random_state": 42,
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "n_train_full": 891,
+    "n_test_full": 418,
+    "n_train": 712,
+    "n_val": 179,
+    "n_features": 17,
+    "feature_cols": [
+      "Pclass",
+      "Sex_Encoded",
+      "Age",
+      "SibSp",
+      "Parch",
+      "Fare_Log",
+      "Family_Size",
+      "Is_Alone",
+      "Has_Cabin",
+      "Age_Group",
+      "Embarked_Q",
+      "Embarked_S",
+      "Title_Master",
+      "Title_Miss",
+      "Title_Mr",
+      "Title_Mrs",
+      "Title_Rare"
+    ],
+    "primary_metric": "roc_auc",
+    "selected_model": "logistic_regression",
+    "selected_model_label": "Logistic Regression",
+    "working_threshold": 0.5,
+    "threshold_experiment": {
+      "oof_best_threshold": 0.4600000000000001,
+      "oof_best_f1": 0.776173285198556,
+      "validation_at_oof_threshold": {
+        "accuracy": 0.8324022346368715,
+        "precision": 0.7746478873239436,
+        "recall": 0.7971014492753623,
+        "f1": 0.7857142857142857,
+        "roc_auc": 0.8707509881422926
+      },
+      "selected_threshold": 0.5
+    },
+    "python": "3.11.9"
+  }
+}

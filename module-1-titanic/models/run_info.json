@@ -1,0 +1,31 @@
+{
+  "student": "Уразметов Артём Русланович",
+  "group": "АСОиУбз-23-2 (ЗФО)",
+  "discipline": "Машинное обучение (продвинутый уровень)",
+  "academic_year": "2026/2027",
+  "submission_date": "2026-12-08",
+  "repository": "https://github.com/Artem69672/ml-course-urazmetov",
+  "module": "module-1-titanic",
+  "notebook": "module-1-titanic/notebook.ipynb",
+  "dataset": "Titanic - Machine Learning from Disaster",
+  "selected_model": "Logistic Regression",
+  "working_threshold": 0.5,
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "n_train": 712,
+  "n_val": 179,
+  "n_features": 17,
+  "generated_at_utc": "2026-12-08T14:39:35+00:00",
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "requests": "2.34.2"
+  }
+}
