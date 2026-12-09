@@ -1,0 +1,32 @@
+{
+  "student": "Уразметов Артём Русланович",
+  "group": "АСОиУбз-23-2 (ЗФО)",
+  "discipline": "Машинное обучение (продвинутый уровень)",
+  "academic_year": "2026/2027",
+  "submission_date": "2026-12-09",
+  "repository": "https://github.com/Artem69672/ml-course-urazmetov",
+  "module": "module-2-house-prices",
+  "notebook": "module-2-house-prices/notebook.ipynb",
+  "dataset": "House Prices - Advanced Regression Techniques",
+  "selected_model": "Lasso",
+  "selected_model_scaled": true,
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "n_train": 1166,
+  "n_val": 292,
+  "n_features": 257,
+  "generated_at_utc": "2026-12-09T15:47:12+00:00",
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "requests": "2.34.2"
+  }
+}
