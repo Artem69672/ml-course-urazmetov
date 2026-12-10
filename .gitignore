@@ -51,3 +51,6 @@ nul
 
 # Local agent session log
 session.jsonl
+
+# CatBoost training logs
+catboost_info/
